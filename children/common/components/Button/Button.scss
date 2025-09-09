@@ -1,0 +1,130 @@
+@use 'scss/main' as main;
+// TODO: Refactor for icon styles
+
+.ai-button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  color: main.$brand-accessible;
+  background-color: transparent;
+  border: 1px solid transparent;
+  border-radius: 0.25rem;
+  text-decoration: none;
+  &:hover,
+  &:focus,
+  &:active {
+    color: main.$brand-accessible-active;
+  }
+  &:focus {
+    @include main.focus-styles;
+  }
+  + .ai-button {
+    margin-left: 0.5rem;
+  }
+  > .ai-icon {
+    margin-right: 0.25rem;
+  }
+  &-neutral,
+  &-brand,
+  &-outline-brand,
+  &-destructive,
+  &-outline-destructive {
+    padding: 0.35rem 1rem;
+  }
+  &-brand,
+  &-outline-brand {
+    border-color: main.$brand-accessible;
+  }
+  &-brand,
+  &-destructive {
+    color: main.$white;
+    &:hover,
+    &:focus,
+    &:active {
+      color: main.$white;
+    }
+  }
+  &-neutral,
+  &-outline-brand,
+  &-outline-destructive {
+    background-color: main.$white;
+    &:hover {
+      background-color: main.$color-gray-3;
+    }
+    &:active {
+      background-color: main.$color-gray-4;
+    }
+  }
+  &-brand {
+    background-color: main.$brand-accessible;
+    &:hover,
+    &:focus,
+    &:active {
+      border-color: main.$brand-accessible-active;
+      background-color: main.$brand-accessible-active;
+    }
+  }
+  &-neutral,
+  &-outline-destructive {
+    border-color: main.$color-gray-5;
+  }
+  &-destructive {
+    border-color: main.$color-background-destructive;
+    background-color: main.$color-background-destructive;
+    &:hover {
+      border-color: main.$color-background-destructive-hover;
+      background-color: main.$color-background-destructive-hover;
+    }
+    &:active {
+      border-color: main.$color-background-destructive-active;
+      background-color: main.$color-background-destructive-active;
+    }
+  }
+  &-default-destructive,
+  &-outline-destructive {
+    color: main.$color-background-destructive;
+    &:hover,
+    &:focus,
+    &:active {
+      color: main.$color-text-destructive-hover;
+    }
+  }
+  &:disabled {
+    color: main.$color-gray-5;
+    background-color: main.$white;
+    border-color: main.$color-gray-5;
+    cursor: not-allowed;
+  }
+  &-brand,
+  &-destructive {
+    &:disabled {
+      color: main.$white;
+      background-color: main.$color-gray-5;
+    }
+  }
+  &-default, &-default-destructive {
+    &:disabled {
+      background-color: transparent;
+      border: none;
+    }
+  }
+  &-loading {
+    cursor: wait;
+    > .ai-button__value {
+      color: transparent;
+    }
+    > .ai-button__loader-container {
+      position: absolute;
+      left: 0;
+      display: flex;
+      justify-content: center;
+      width: 100%;
+    }
+  }
+  &__value {
+    display: flex;
+    align-items: center;
+  }
+}

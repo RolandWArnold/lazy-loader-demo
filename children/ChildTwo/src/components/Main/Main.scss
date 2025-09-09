@@ -1,0 +1,57 @@
+@use 'scss/main' as main;
+
+.child-two-main {
+  padding: 0.2rem;
+  flex: 1;
+  background-color: #f3f4f7;
+  display: flex;
+  flex-direction: column;
+  &__wrapper {
+    height: 100%;
+    padding: 1rem;
+    padding-bottom: 1.5rem;
+    border: 1px solid #d8dde6;
+    background-color: #fff;
+    overflow: auto;
+  }
+  &__lhs {
+    display: block;
+    width: 50%;
+    float: left;
+  }
+  &__rhs {
+    display: block;
+    width: 50%;
+    float: right;
+  }
+  &__position-buttons {
+    width: 150px;
+    display: block;
+    margin: auto;
+  }
+  &__col {
+    flex: 1; /* distributes space on the line equally among items */
+    margin: 1em;
+  }
+  &__header,
+  &__row {
+    display: flex; /* aligns all child elements (flex items) in a row */
+    width: 100%;
+    text-align: center;
+  }
+  &__title {
+    font-family: Salesforce Sans, Arial, sans-serif;
+    font-size: 2em;
+    font-weight: 600;
+    text-align: center;
+  }
+  &__subheading {
+    font-family: Salesforce Sans, Arial, sans-serif;
+    font-size: 1.5em;
+    font-weight: 600;
+    text-align: center;
+  }
+  &__info {
+    margin: 1em;
+  }
+}

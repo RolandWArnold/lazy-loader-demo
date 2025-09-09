@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2019",
+    "module": "ESNext",
+    "jsx": "react",
+    "allowJs": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "strict": false,
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "lib": ["ES2019", "DOM"],
+    "types": ["node"]
+  },
+  "include": ["./Child*/src/**/*", "./common/**/*"],
+  "exclude": ["node_modules"]
+}

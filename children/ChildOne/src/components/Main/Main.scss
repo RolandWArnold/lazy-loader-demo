@@ -1,0 +1,45 @@
+@use 'scss/main' as main;
+
+.child-one-main {
+  padding: 0.01rem;
+  flex: 1;
+  height: 100%;
+  background-color: #f3f4f7;
+  display: flex;
+  flex-direction: column;
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    border: 1px solid #00315c;
+    overflow: auto;
+  }
+  &__background {
+    height: 100%;
+    width: 100%;
+    background: url('https://cdn.pixabay.com/photo/2018/02/09/11/37/travel-3141441_1280.jpg')
+      50% 50% no-repeat;
+    background-size: cover;
+    // https://cdn.pixabay.com/photo/2018/02/09/11/37/travel-3141441_1280.jpg
+    // https://cdn.pixabay.com/photo/2019/10/17/02/39/villa-4555818_1280.jpg
+    // https://cdn.pixabay.com/photo/2017/08/27/10/16/interior-2685522_1280.jpg
+    // https://cdn.pixabay.com/photo/2019/06/13/19/10/pool-house-4272310_1280.jpg
+  }
+  &__text {
+    line-height: 0;
+    text-align: center;
+    vertical-align: middle;
+    height: 100%;
+    color: #fff;
+    text-shadow: 5px 5px 5px #000; //#001324;
+    font: 12em 'Fira Sans', cursive;
+  }
+  &__center {
+    position: absolute;
+    top: 50%;
+    left: 35%;
+    width: 80%;
+    margin: -15% 0 0 -25%;
+  }
+}

@@ -1,0 +1,42 @@
+@use 'scss/main' as main;
+
+.child-three-main {
+  padding: 0.2rem;
+  flex: 1;
+  background-color: #f3f4f7;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  color: rgb(20, 116, 224);
+  &__wrapper {
+    height: 100%;
+    padding: 1rem;
+    padding-bottom: 1.5rem;
+    border: 1px solid #d8dde6;
+    background-color: #fff;
+    overflow: auto;
+  }
+  &__big-writing {
+    font-family: Salesforce Sans, Arial, sans-serif;
+    font-size: 2em;
+    font-weight: 600;
+    width: 100%;
+    height: 70%;
+    word-break: break-all;
+  }
+  &__title {
+    color: #000;
+    font-family: Salesforce Sans, Arial, sans-serif;
+    font-size: 2em;
+    font-weight: 600;
+    word-break: break-all;
+  }
+}
+
+.ai-input__label {
+  text-align: center;
+  font-family: Salesforce Sans, Arial, sans-serif;
+  font-size: 2em;
+  font-weight: 600;
+  word-break: break-all;
+}

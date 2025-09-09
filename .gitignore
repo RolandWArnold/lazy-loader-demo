@@ -1,0 +1,97 @@
+# .NET/Visual Studio
+*.suo
+*.user
+*.userprefs
+*.sln.docstates
+[Dd]ebug/
+[Rr]elease/
+x64/
+[Bb]in/
+[Oo]bj/
+.vs/
+tmp/
+
+# NuGet Packages
+*.nupkg
+# The packages folder can be ignored because of Package Restore
+**/packages/*
+# except build/, which is used as an MSBuild target.
+!**/packages/build/
+
+# ReSharper is a .NET coding add-in
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+
+# Things that show up after installing serverless-prune locally
+node_modules
+
+# Virtual environments for Python codebases
+venv
+.pytest_cache
+
+# Used by pyenv
+.python-version
+
+# I noticed this has been added when pytest is run
+# it could be from pytest-watch
+.pytest_cache
+
+*.jar
+out
+dump.rdb
+**/.gradle
+**/.idea
+**/build/
+
+Apps/api-core-service/MLServices/frontend/
+**/dist/
+**/sandbox-dist/
+
+**/*.iml
+**/*.pyc
+**.project
+**.classpath
+**.settings
+**/*.log
+**/*.log.*
+
+# Coverage reports
+**/htmlcov/
+**/coverage
+**/.coverage
+**/.coverage.*
+**/*,cover
+
+# Visual Studio Code
+.vscode/
+
+manifest.properties
+.DS_Store
+.history
+.sfdx
+
+# Jar version info files. These are created by the Gradle buildVersion task for each build.
+**/BuildInfo.java
+
+**/bin/
+
+# Elastic Beanstalk Files
+
+.elasticbeanstalk/*
+!.elasticbeanstalk/*.cfg.yml
+!.elasticbeanstalk/*.global.yml
+
+# Serverless
+.serverless
+
+*.exe.stackdump
+
+# terraform
+**/.terraform/*
+terraform.tfstate
+terraform.tfstate.backup
+
+# User
+scratchpad.js
+.vscode/settings.json

@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Salesforce Sans, Arial, sans-serif;
+}
+
+.ai-navigation-header {
+  position: fixed;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 50px;
+  border-bottom: 3px #0070d2 solid;
+  background-color: #fff;
+  z-index: 1200;
+  &__logo-button,
+  &__control {
+    margin: 0.75rem;
+    border: none;
+    background: none;
+    padding: 0;
+    cursor: pointer;
+  }
+  &__logo {
+    width: 12.5rem;
+  }
+  &__right {
+    display: flex;
+  }
+  &__tabs-container {
+    display: flex;
+  }
+  &__tab {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    padding: 0 1rem;
+    color: #000;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    text-decoration: none;
+    &:not(:first-of-type) {
+      margin-left: 0.25rem;
+    }
+    &:hover {
+      color: #007add;
+      text-decoration: none;
+    }
+    &.active {
+      background-color: #46a7fc;
+      color: #fff;
+      text-decoration: none;
+    }
+  }
+  &__controls-container {
+    display: flex;
+    align-items: center;
+  }
+  &__control-wrapper {
+    position: relative;
+  }
+  &__control {
+    &-active,
+    &:hover {
+      * g {
+        fill: #007add;
+      }
+    }
+  }
+  &__drop-down-menu {
+    position: absolute;
+    right: 0;
+    margin: 0.25rem 0;
+    padding: 0.25rem 0;
+    min-width: 12rem;
+    border: 1px solid #dddbda;
+    border-radius: 0.25rem;
+    background: #fff;
+    font-size: 0.75rem;
+    list-style: none;
+  }
+  &__drop-down-item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 1rem 1.25rem;
+    color: #080707;
+    cursor: pointer;
+    &:hover {
+      background-color: #f3f2f2;
+    }
+  }
+  &__drop-down-button {
+    border: none;
+    background: none;
+    font-size: 1rem;
+  }
+}

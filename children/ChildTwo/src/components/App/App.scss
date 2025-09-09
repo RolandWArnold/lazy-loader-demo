@@ -1,0 +1,10 @@
+.ai-app {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+  &__loader-container {
+    display: flex;
+    height: 100%;
+  }
+}

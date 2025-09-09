@@ -1,0 +1,61 @@
+<svg width="689px" height="436px" viewBox="0 0 689 436" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.5 (67469) - http://www.bohemiancoding.com/sketch -->
+    <title>bg_errorillustration</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <rect id="path-1" x="0" y="0" width="44.5823529" height="113.365652" rx="2"></rect>
+        <filter x="-15.7%" y="-6.2%" width="131.4%" height="112.3%" filterUnits="objectBoundingBox" id="filter-2">
+            <feOffset dx="0" dy="8" in="SourceAlpha" result="shadowOffsetInner1"></feOffset>
+            <feComposite in="shadowOffsetInner1" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner1"></feComposite>
+            <feColorMatrix values="0 0 0 0 1   0 0 0 0 1   0 0 0 0 1  0 0 0 1 0" type="matrix" in="shadowInnerInner1"></feColorMatrix>
+        </filter>
+        <rect id="path-3" x="0.491704216" y="0.434754067" width="62.8205882" height="145.755838"></rect>
+        <rect id="path-5" x="108" y="0" width="487" height="61" rx="2"></rect>
+        <filter x="-1.0%" y="-8.2%" width="102.1%" height="116.4%" filterUnits="objectBoundingBox" id="filter-6">
+            <feOffset dx="0" dy="10" in="SourceAlpha" result="shadowOffsetInner1"></feOffset>
+            <feComposite in="shadowOffsetInner1" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner1"></feComposite>
+            <feColorMatrix values="0 0 0 0 1   0 0 0 0 1   0 0 0 0 1  0 0 0 1 0" type="matrix" in="shadowInnerInner1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="bg_errorillustration">
+            <path d="M581.136071,150.717759 L580.619233,152.463216 L578.832357,152.810804 C567.966044,154.924545 560,164.484598 560,175.690476 C560,188.567384 570.432411,199 583.315805,199 L662.684195,199 C675.562479,199 686,188.565845 686,175.690476 C686,167.185409 681.412007,159.489038 674.140805,155.3812 L672.64746,154.53754 L672.616916,152.822631 C672.29271,134.619742 657.375555,120 639.068462,120 C627.280351,120 616.552089,126.102044 610.480525,135.917668 L609.240453,137.922437 L606.999257,137.191738 C604.972868,136.531073 602.842247,136.190476 600.661538,136.190476 C591.576158,136.190476 583.666312,142.172675 581.136071,150.717759 Z" id="Cloud" stroke="#EEF1F6" stroke-width="6" transform="translate(623.000000, 159.500000) scale(-1, 1) translate(-623.000000, -159.500000) "></path>
+            <rect id="Rectangle-1547" stroke="#CFD7E6" stroke-width="6" fill="#FFFFFF" x="111" y="3" width="481" height="355" rx="2"></rect>
+            <path d="M30.2368343,226.881689 L29.8326274,228.598116 L28.1363369,229.079885 C13.3761288,233.271982 3,246.805759 3,262.383333 C3,281.501481 18.4988555,297 37.6172935,297 L149.382706,297 C168.502955,297 184,281.504513 184,262.383333 C184,248.564818 175.829366,236.24067 163.416869,230.728781 L161.66606,229.951318 L161.634802,228.035905 C161.209202,201.955714 139.936604,181 113.826087,181 C97.0736031,181 81.8185145,189.685047 73.1532081,203.670631 L71.9028834,205.688623 L69.6515123,204.935673 C66.5566927,203.90064 63.2974996,203.366667 59.9619565,203.366667 C45.7194054,203.366667 33.4584025,213.201603 30.2368343,226.881689 Z" id="Cloud" stroke="#CFD7E6" stroke-width="6" fill="#FFFFFF"></path>
+            <g id="Group-2" transform="translate(459.172285, 291.937528) scale(-1, 1) rotate(-315.000000) translate(-459.172285, -291.937528) translate(357.672285, 113.437528)">
+                <rect id="Rectangle-453" stroke="#CFD7E6" stroke-width="6" fill="#FFFFFF" x="89.1647059" y="194.341117" width="24.3176471" height="149.804611" rx="2"></rect>
+                <g id="Group-4" transform="translate(79.032353, 242.782528)">
+                    <g id="Rectangle-453">
+                        <use fill="#EEF1F6" fill-rule="evenodd" xlink:href="#path-1"></use>
+                        <use fill="black" fill-opacity="1" filter="url(#filter-2)" xlink:href="#path-1"></use>
+                        <use stroke="#CFD7E6" stroke-width="6" xlink:href="#path-1"></use>
+                    </g>
+                    <path d="M6.07941176,107.292492 L6.07941176,95.1461719 L18.2258411,95.1461719 C11.5175534,95.1461719 6.07941176,100.58279 6.07941176,107.292492 Z" id="Rectangle-189-Copy-10" fill="#CFD7E6" transform="translate(12.152626, 101.219332) scale(1, -1) translate(-12.152626, -101.219332) "></path>
+                    <path d="M26.3571801,107.292492 L26.3571801,95.1461719 L38.5036094,95.1461719 C31.7953217,95.1461719 26.3571801,100.58279 26.3571801,107.292492 Z" id="Rectangle-189-Copy-10" fill="#CFD7E6" transform="translate(32.430395, 101.219332) scale(-1, -1) translate(-32.430395, -101.219332) "></path>
+                </g>
+                <path d="M101.323529,202.438664 C45.3640893,202.438664 -6.82121026e-13,157.121225 -6.82121026e-13,101.219332 C-6.82121026e-13,45.3174385 45.3640893,5.68434189e-13 101.323529,5.68434189e-13 C157.28297,5.68434189e-13 202.647059,45.3174385 202.647059,101.219332 C202.647059,157.121225 157.28297,202.438664 101.323529,202.438664 Z M101.323529,182.194797 C146.091081,182.194797 182.382353,145.940846 182.382353,101.219332 C182.382353,56.4978171 146.091081,20.2438664 101.323529,20.2438664 C56.5559773,20.2438664 20.2647059,56.4978171 20.2647059,101.219332 C20.2647059,145.940846 56.5559773,182.194797 101.323529,182.194797 Z" id="Combined-Shape" stroke="#CFD7E6" stroke-width="6" fill="#FFFFFF"></path>
+                <path d="M101.323529,182.194797 C146.091081,182.194797 182.382353,145.940846 182.382353,101.219332 C182.382353,56.4978171 146.091081,20.2438664 101.323529,20.2438664 C56.5559773,20.2438664 20.2647059,56.4978171 20.2647059,101.219332 C20.2647059,145.940846 56.5559773,182.194797 101.323529,182.194797 Z" id="Oval-76" stroke="#CFD7E6" stroke-width="6" fill="#EEF1F6" opacity="0.4"></path>
+                <g id="Group-5" transform="translate(29.209980, 4.308679)">
+                    <mask id="mask-4" fill="white">
+                        <use xlink:href="#path-3"></use>
+                    </mask>
+                    <g id="Rectangle-459"></g>
+                    <path d="M77.293916,151.018301 C107.512014,151.018301 132.008622,126.546884 132.008622,96.359862 C132.008622,66.1728396 107.512014,41.7014228 77.293916,41.7014228 C47.0758184,41.7014228 22.5792101,66.1728396 22.5792101,96.359862 C22.5792101,126.546884 47.0758184,151.018301 77.293916,151.018301 Z" id="Oval-76" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-dasharray="50" mask="url(#mask-4)"></path>
+                </g>
+                <ellipse id="Oval-80" fill="#FFFFFF" cx="84.6200605" cy="150.990469" rx="6.07941176" ry="6.07315991"></ellipse>
+            </g>
+            <g id="Rectangle-1547">
+                <use fill="#EEF1F6" fill-rule="evenodd" xlink:href="#path-5"></use>
+                <use fill="black" fill-opacity="1" filter="url(#filter-6)" xlink:href="#path-5"></use>
+                <rect stroke="#CFD7E6" stroke-width="6" stroke-linejoin="square" x="111" y="3" width="481" height="55" rx="2"></rect>
+            </g>
+            <circle id="Oval-69" fill="#CFD7E6" cx="138" cy="30" r="8"></circle>
+            <circle id="Oval-69" fill="#CFD7E6" cx="167" cy="30" r="8"></circle>
+            <circle id="Oval-69" fill="#CFD7E6" cx="195" cy="30" r="8"></circle>
+            <path d="M120,24 L120,12 L132,12 C125.372583,12 120,17.3711258 120,24 Z" id="Rectangle-189-Copy-10" fill="#CFD7E6"></path>
+            <path d="M569,24 L569,12 L581,12 C574.372583,12 569,17.3711258 569,24 Z" id="Rectangle-189-Copy-10" fill="#CFD7E6" transform="translate(575.000000, 18.000000) scale(-1, 1) translate(-575.000000, -18.000000) "></path>
+            <path d="M120,348 L120,336 L132,336 C125.372583,336 120,341.371126 120,348 Z" id="Rectangle-189-Copy-10" fill="#CFD7E7" transform="translate(126.000000, 342.000000) scale(1, -1) translate(-126.000000, -342.000000) "></path>
+            <path d="M569,348 L569,336 L581,336 C574.372583,336 569,341.371126 569,348 Z" id="Rectangle-189-Copy-10" fill="#CFD7E7" transform="translate(575.000000, 342.000000) scale(-1, -1) translate(-575.000000, -342.000000) "></path>
+        </g>
+    </g>
+</svg>
